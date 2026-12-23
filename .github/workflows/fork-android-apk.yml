@@ -30,7 +30,7 @@ jobs:
       - name: Set Up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          packages: 'platforms;android-37'
+          packages: 'platforms;android-37.2'
 
       - name: Write Signing Keystore
         env:
