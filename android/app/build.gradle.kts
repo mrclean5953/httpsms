@@ -66,6 +66,9 @@ dependencies {
     implementation(platform("com.google.firebase:firebase-bom:34.16.0"))
     implementation("com.journeyapps:zxing-android-embedded:4.3.0")
     implementation("com.google.firebase:firebase-messaging")
+    // firebase-messaging declares play-services-base at runtime scope only; LoginActivity
+    // imports GoogleApiAvailability at compile time, so pin the same version explicitly.
+    implementation("com.google.android.gms:play-services-base:18.9.0")
     implementation("com.squareup.okhttp3:okhttp:5.4.0")
     implementation("com.jakewharton.timber:timber:5.0.1")
     implementation("androidx.preference:preference-ktx:1.2.1")
