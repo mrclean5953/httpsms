@@ -19,3 +19,5 @@ SECURITY_AUDIT_REPORT.md
 skills-lock.json
 .worktrees/
 docs/superpowers
+
+android/app/key.jks
